@@ -1,0 +1,8 @@
+<div class="stopwatch-container">
+  <h2>Stop Watch</h2>
+  <p class="time">Time: {{ elapsedTime | number : "1.1-1" }} seconds</p>
+  <div class="controls">
+    <button (click)="startStop()">{{ isRunning ? "stop" : "start" }}</button>
+    <button (click)="reset()" [disabled]="!elapsedTime">reset</button>
+  </div>
+</div>
